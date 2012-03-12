@@ -4,7 +4,7 @@ For web applications you can use <code class="syntax brush-csharp">InRequestScop
 
 For detailed information about scopes see read the [Ninject core documentation](https://github.com/ninject/ninject/wiki/Object-Scopes).
 
-**NOTE:** InRequestScope is provided by an extension method. In order to use it you need to add Ninject.Web.Common to your usings.
+**NOTE:** InRequestScope is provided by an extension method. In order to use it you need to add _Ninject.Web.Common_ to your usings.
 
 **IMPORTANT**
 
