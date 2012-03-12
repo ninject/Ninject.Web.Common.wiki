@@ -10,7 +10,7 @@ If you are deriving from NinjectHttpApplication you have to add the NinjectHttpM
 &lt;configuration&gt;
   &lt;system.web&gt;
     &lt;httpModules&gt;
-      &lt;add name="NinjectHttpModule" type="Ninject.Web.Common.NinjecthttpModule"/&gt;
+      &lt;add name="NinjectHttpModule" type="Ninject.Web.Common.NinjectHttpModule"/&gt;
     &lt;/httpModules&gt;
   &lt;/system.web&gt;
 &lt;/configuration&gt;
