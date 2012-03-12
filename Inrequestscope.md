@@ -4,6 +4,8 @@ For web applications you can use <code class="syntax brush-csharp">InRequestScop
 
 For detailed information about scopes see read the [Ninject core documentation](https://github.com/ninject/ninject/wiki/Object-Scopes).
 
+****NOTE****: InRequestScope is provided by an extension method. In order to use it you need to add Ninject.Web.Common to your usings.
+
 **IMPORTANT**
 
 The Ninject kernel maintains a weak reference to scoping objects and will automatically dispose of objects associated with the scoping object when the weak reference to it is no longer valid.  Since <code class="syntax brush-csharp">InRequestScope()</code> uses <code class="syntax brush-csharp">HttpContext.Current</code> or <code class="syntax brush-csharp">OperationContext.Current</code> as the scoping object, any associated objects created will not be destroyed until <code class="syntax brush-csharp">HttpContext.Current</code> or <code class="syntax brush-csharp">OperationContext.Current</code> is destroyed. Since IIS/.NET manages the lifecycle of these objects, disposal of your objects is tied to whenever IIS/.NET decides to destroy them and that may not be predictable. To get more deterministic behavior, you can do any of the following:
