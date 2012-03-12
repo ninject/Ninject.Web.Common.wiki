@@ -1,3 +1,5 @@
+# Injecting IHttpModules
+
 Ninject.Web.Common lets you inject IHttpModules very easily. The only thing you have to do is to add a binding for your http module like this:
 
 <pre class="syntax brush-csharp">
