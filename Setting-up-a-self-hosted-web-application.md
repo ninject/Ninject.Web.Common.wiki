@@ -2,7 +2,7 @@ This chapter explains how to setup an application in case you want to host the w
 
 The first step is to add a reference to Ninject.Web.Common.Selfhost either by adding the reference manually or install the corresponding NuGet Package.
 
-The second step is to create and start a <code class="syntax brush-csharp">NinjectSelfHostBootstrapper<code> instance in cour composition root of your application like shown in the following example:
+The second step is to create and start a <code class="syntax brush-csharp">NinjectSelfHostBootstrapper</code> instance in cour composition root of your application like shown in the following example:
 
 <pre class="syntax brush-csharp">
 ```text
