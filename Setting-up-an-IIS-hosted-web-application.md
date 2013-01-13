@@ -9,6 +9,7 @@ There are two ways to setup a web application. The first one in to use the binar
 Create a new web application of you choice and add references to Ninject and Ninject.Web.Common from the Github download. Then change the global.asax to derive from NinjectHttpApplication instead of HttpApplication and override CreateKernel to create a kernel and load all modules that you need in your application. One way to load all modules is to tell Ninject to load all modules from your application assemblies. Here is an example of the global.asax in case of an MVC application.
 
 <pre class="syntax brush-csharp">
+```text
 public class MvcApplication : NinjectHttpApplication
 {
    public static void RegisterGlobalFilters(GlobalFilterCollection filters)
@@ -56,6 +57,7 @@ public class MvcApplication : NinjectHttpApplication
        RegisterRoutes(RouteTable.Routes);
    }
 }
+```
 </pre>
 
 # NuGet Package
