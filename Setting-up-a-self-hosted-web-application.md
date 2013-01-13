@@ -4,6 +4,8 @@ The first step is to add a reference to Ninject.Web.Common.Selfhost either by ad
 
 The second step is to create and start a <code>NinjectSelfHostBootstrapper<code> instance in cour composition root of your application like shown in the following example:
 
+<pre class="syntax brush-csharp">
+```text
 private void StartNinjectSelfHost()
 {
     var someServiceConfiguration = ...    // Configurations are specific to the type of
@@ -26,3 +28,5 @@ private static StandardKernel CreateKernel()
     kernel.Load(Assembly.GetExecutingAssembly());
     return kernel;
 }
+```
+<pre class="syntax brush-csharp">
