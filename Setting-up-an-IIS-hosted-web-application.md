@@ -1,3 +1,6 @@
+**This page is beeing updated to the current development version. Please read https://github.com/ninject/Ninject.Web.Common/wiki/Setting-up-an-IIS-hosted-web-application/6d9bf167a569418e86e71e813d1b4f4cef2d519c for the documentation of the current release**
+
+
 This chapter explains how to setup an ASP.NET MVC, WebAPI, ASP.NET WebForms or/and WCF application when it is hosted on IIS. Each of theses web application types require and additional extension which must be installed aside this one. They all can coexist in the same application.
 
 There are two ways to setup a web application. The first one in to use the binaries from the Github download. The second one to install the nuget package. Both ways are installing the **same assemblies**. The approach described in using binaries from Github can also be used for the NuGet package.
