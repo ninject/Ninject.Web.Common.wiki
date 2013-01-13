@@ -1,4 +1,4 @@
-**This chapeter explains a new feature comming with the next release. It is not supported by the current release.**
+**This chapter explains a new feature comming with the next release. It is not supported by the current release.**
 
 This chapter explains how to setup an application in case you want to host the web services yourself in you application instead of deploying the application to IIS.
 
