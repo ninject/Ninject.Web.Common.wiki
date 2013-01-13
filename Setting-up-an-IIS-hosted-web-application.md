@@ -61,7 +61,7 @@ public class MvcApplication : NinjectHttpApplication
 </pre>
 
 # NuGet Package
-After creating a new web application run Install-Package Ninject.Web.Common from the package manager console. Make sure that you are using NuGet 1.6 or higher. Using an older version will result in missing references. This will download and install all required assemblies and add some source code to integrate it into the application. After the installation you will find the NinjectWebCommon class shown below in the App_Start folder.
+After creating a new web application run Install-Package Ninject.Web.Common.WebHost from the package manager console. Make sure that you are using NuGet 1.6 or higher. Using an older version will result in missing references. This will download and install all required assemblies and add some source code to integrate it into the application. After the installation you will find the NinjectWebCommon class shown below in the App_Start folder.
 
 <pre class="syntax brush-csharp">
 ```text
