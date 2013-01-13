@@ -10,13 +10,17 @@ Then you can create and start a <code class="syntax brush-csharp">NinjectSelfHos
 ```text
 private void StartNinjectSelfHost()
 {
-    var someServiceConfiguration = ...    // Configurations are specific to the type of
-    var anotherServiceConfiguration = ... // web service. Please read the documentation for
-                                                  // the technology you are using.
+    var someWcfService = NinjectWcfConfiguration.Create<MyWcfService, NinjectServiceSelfHostFactory>();
+    var webApiConfiguration = new HttpSelfHostConfiguration("http://localhost:8080");
+    webApiConfiguration.Routes.MapHttpRoute(
+                name: "DefaultApi",
+                routeTemplate: "{controller}/{id}",
+                defaults: new { id = RouteParameter.Optional, controller = "values" });
+
     this.selfHost = new NinjectSelfHostBootstrapper(
         CreateKernel, 
-        someServiceConfiguration,
-        anotherServiceConfiguration);
+        someWcfService,
+        webApiConfiguration);
     this.selfHost.Start();
 }
 
