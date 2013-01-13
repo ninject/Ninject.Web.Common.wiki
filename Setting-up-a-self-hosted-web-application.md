@@ -29,4 +29,4 @@ private static StandardKernel CreateKernel()
     return kernel;
 }
 ```
-<pre class="syntax brush-csharp">
+</pre>
