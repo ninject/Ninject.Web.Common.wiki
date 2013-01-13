@@ -1,1 +1,1 @@
-This extension comes with an additional assembly to add request scope support to the xml configuration. Just add a reference to Ninject.Web.Common.Xml and then you are able to use the "request" as scope in the xml configuration.
+This extension comes with an additional assembly to add request scope support to the xml configuration. Just add a reference to Ninject.Web.Common.Xml and then you are able to use "request" as scope in the xml configuration.
