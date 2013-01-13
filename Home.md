@@ -8,7 +8,7 @@ Ninject.Web.Common provides the base infrastructure for all web type extension. 
 
 ## Binaries
 * Current release: [http://code.google.com/p/ninject2/downloads/list?q=Ninject.Web.Common](http://code.google.com/p/ninject2/downloads/list?q=Ninject.Web.Common)
-* Latest build: http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt360&buildId=lastSuccessful&tab=artifacts
+* Latest build: http://teamcity.bbv.ch/viewLog.html?buildTypeId=bt360&buildId=lastSuccessful&tab=artifacts
 
 ## Documentation: 
 * [[Setting up an IIS hosted web application]]
