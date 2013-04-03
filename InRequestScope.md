@@ -10,7 +10,7 @@ For detailed information about Scopes and Disposal, see read the [Object Scopes 
 
 The Ninject kernel maintains a weak reference to scoping objects and will automatically Dispose of objects associated with a scoping object when the weak reference to it is no longer valid.  Since <code class="syntax brush-csharp">InRequestScope()</code> uses <code class="syntax brush-csharp">HttpContext.Current</code> or <code class="syntax brush-csharp">OperationContext.Current</code> as the scoping object, any associated objects created will not be destroyed until <code class="syntax brush-csharp">HttpContext.Current</code> or <code class="syntax brush-csharp">OperationContext.Current</code> is destroyed. Since IIS/ASP.NET manages the lifecycle of these objects, disposal of your objects is tied to whenever IIS/.NET decides to destroy them and that may not be predictable.
 
-While it's trivially true that generating and `Disposing` a fresh `Kernel` per Request will work, it's definitely not recommended. The following two mechanisms can be employed:
+While it's trivially true that generating and `Disposing` a fresh `Kernel` per Request will work, it's definitely not recommended. Either of following mechanisms can be used to ensure deterministic `Dispose` calls:
 
 ### Use the `Ninject.Web.Common` package
 
