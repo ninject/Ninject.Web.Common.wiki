@@ -6,7 +6,7 @@ First you have to add a reference to Ninject.Web.Common.OwinHost either by addin
 Then you can initialize the Ninject middleware with the extension method UseNinjectMiddleware and register the WebApi through Ninject with the extension method UseNinjectWebApi. To start the WebApi you have to pass a Configuration. This configuration is specific to the WebApi technology. Please read the documentation for this technologies to get more informations about how to configure a service.
 
 ````text`
-public void Configuration(IAppBuilder app)`
+public void Configuration(IAppBuilder app)
 {
     var webApiConfiguration = new HttpConfiguration();
     webApiConfiguration.Routes.MapHttpRoute(
