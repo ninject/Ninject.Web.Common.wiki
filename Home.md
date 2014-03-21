@@ -13,6 +13,7 @@ Ninject.Web.Common provides the base infrastructure for all web type extension. 
 ## Documentation: 
 * [[Setting up an IIS hosted web application]]
 * [[Setting up a self hosted web application]]
+* [[Setting up a OWIN WebApi application]]
 * [[InRequestScope]]
 * [[Injecting IHttpModules]]
 * [[XML configuration]]
