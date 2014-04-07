@@ -1,6 +1,6 @@
 This chapter explains how to setup an application in case you want to host the web services yourself in you application instead of deploying the application to IIS.
 
-The first you have to add a reference to Ninject.Web.Common.Selfhost either by adding the reference manually or installing the corresponding NuGet Package.
+The first you have to add a reference to **Ninject.Web.Common.Selfhost** either by adding the reference manually or installing the corresponding NuGet Package.
 
 Then you can create and start a <code class="syntax brush-csharp">NinjectSelfHostBootstrapper</code> instance in cour composition root of your application like shown in the following example. In order to host services in this bootstrapper you have to pass one or more configurations to the bootstrapper. These configurations are specific to the technology you are using (WCF, WebAPI, ...). Please read the documentation for the technologies that you are using for more informations about how to configure a service. 
 
