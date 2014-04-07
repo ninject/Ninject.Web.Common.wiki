@@ -4,8 +4,7 @@ The first you have to add a reference to **Ninject.Web.Common.Selfhost** either 
 
 Then you can create and start a <code class="syntax brush-csharp">NinjectSelfHostBootstrapper</code> instance in cour composition root of your application like shown in the following example. In order to host services in this bootstrapper you have to pass one or more configurations to the bootstrapper. These configurations are specific to the technology you are using (WCF, WebAPI, ...). Please read the documentation for the technologies that you are using for more informations about how to configure a service. 
 
-<pre class="syntax brush-csharp">
-```text
+```C#
 private void StartNinjectSelfHost()
 {
     var someWcfService = NinjectWcfConfiguration.Create<MyWcfService, NinjectServiceSelfHostFactory>();
@@ -33,4 +32,3 @@ private static StandardKernel CreateKernel()
     return kernel;
 }
 ```
-</pre>
