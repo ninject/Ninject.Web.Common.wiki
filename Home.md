@@ -6,6 +6,8 @@ Ninject.Web.Common provides the base infrastructure for all web type extension. 
 * Ninject.Web
 * Ninject.Extensions.Wcf
 
+**This extension is not intended to be used standallone. At least one is required!**
+
 ## Binaries
 * Current release: [http://code.google.com/p/ninject2/downloads/list?q=Ninject.Web.Common](http://code.google.com/p/ninject2/downloads/list?q=Ninject.Web.Common)
 * Latest build: https://teamcity.bbv.ch/viewLog.html?buildTypeId=bt29&buildId=lastSuccessful&tab=artifacts
