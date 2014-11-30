@@ -1,4 +1,4 @@
-This chapter explains how to setup an ASP.NET MVC, WebAPI, ASP.NET WebForms or/and WCF application when it is hosted on IIS. Each of theses web application types require and additional extension which must be installed aside this one. They can all coexist in the same application.
+This chapter explains how to setup an ASP.NET MVC, WebAPI, ASP.NET WebForms or/and WCF application when it is hosted on IIS. Each of theses web application types require an additional extension which must be installed aside this one. They can all coexist in the same application.
 
 There are two ways to setup a web application. The first one is to use the binaries from the Github download. The second one is to install the nuget package. Both ways will install the **same assemblies**. The approach described in using binaries from Github can also be used for the NuGet package.
 
