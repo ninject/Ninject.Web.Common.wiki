@@ -108,4 +108,4 @@ Modify the CreateKernel method to create the kernel as you need it in your appli
 # What's the difference between these approaches?
 Both approaches do exactly the same thing. They hook Ninject into a IIS hosted web application. The only difference is that they use a different approach to do this. The reason for using different approaches is that the NuGet package can provide out of the box integration by adding one file. Otherwise it would require complicated modifications of the global.asax
 
-NOTE: If you decide to go with the first approach if using the NuGet package (for which there is no reason) you have to delete the App_Start folder and remove the references to WebActivator and Microsoft.Web.Infrastructure.
+NOTE: If you decide to go with the first approach of not using the NuGet package (for which there is no reason) you have to delete the App_Start folder and remove the references to WebActivator and Microsoft.Web.Infrastructure.
