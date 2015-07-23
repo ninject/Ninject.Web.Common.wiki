@@ -1,4 +1,6 @@
-**This chapter explains a new feature from the release 3.2.1.**
+**This chapter explains a new feature from the release 3.2.1.** 
+
+(FYI - You will need Version 3.2.4 or newer, otherwise you will get a `Ninject.ActivationException` regarding `HttpConfiguration`. See: [stackoverflow thread](http://stackoverflow.com/questions/28711963/ninject-activationexception-thrown-only-on-first-web-request-webapi-2-own-3-n) for more details.)
 
 This chapter explains how to setup an application in case you want to use the OWIN (Open Web Interface for .NET) interface to be able to move your application between OWIN supporting hosts without making code changes.
 
