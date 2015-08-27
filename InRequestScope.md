@@ -26,7 +26,7 @@ The <code class="syntax brush-csharp">Ninject.Web.Common</code> package generate
 &lt;configuration&gt;
   &lt;system.web&gt;
     &lt;httpModules&gt;
-      &lt;add name="OnePerRequestModule" type="Ninject.OnePerRequestModule"/&gt;
+      &lt;add name="OnePerRequestModule" type="Ninject.Web.Common.OnePerRequestHttpModule"/&gt;
     &lt;/httpModules&gt;
   &lt;/system.web&gt;
 &lt;/configuration&gt;
