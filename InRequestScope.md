@@ -16,7 +16,7 @@ While it's trivially true that generating and `Disposing` a fresh `Kernel` per R
 
 The <code class="syntax brush-csharp">Ninject.Web.Common</code> package generates code to register the <code class="syntax brush-csharp">OnePerRequestModule</code> for you in `NinjectWebCommon.cs`:-
 
-<code class="syntax brush-csharp">DynamicModuleUtility.RegisterModule(typeof(OnePerRequestHttpModule)))</code>
+<code class="syntax brush-csharp">DynamicModuleUtility.RegisterModule(typeof(OnePerRequestHttpModule))</code>
 
 ### Manually registering `OnePerRequestModule` in web.config (e.g. if you're not using a `Ninject.Web.MVC*` NuGet Package)
 
